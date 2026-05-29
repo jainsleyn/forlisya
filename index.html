@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Лися 💕 — наша история</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@300;400;500;600&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<canvas id="hearts-bg"></canvas>
+
+<!-- intro overlay -->
+<div id="intro">
+  <div class="intro-inner">
+    <div class="intro-heart">🤍</div>
+    <p class="intro-sub">для самой важной</p>
+    <h1 class="intro-name">Лиси</h1>
+    <button id="enter-btn">открыть нашу историю</button>
+  </div>
+</div>
+
+<main id="content">
+
+  <!-- HERO -->
+  <section class="hero section">
+    <div class="hero-dates">9 мая — 29 мая · 2026</div>
+    <h1 class="hero-title">Наша<span>история</span></h1>
+    <p class="hero-tag">20 дней, которые изменили всё 💕</p>
+    <div class="scroll-hint">листай вниз ↓</div>
+  </section>
+
+  <!-- NUMBERS -->
+  <section class="section numbers">
+    <h2 class="sec-title reveal">Наши цифры</h2>
+    <p class="sec-sub reveal">всё, что мы успели за эти дни</p>
+    <div class="num-grid">
+      <div class="num-card reveal"><div class="num" data-target="20">0</div><div class="num-label">дней вместе</div></div>
+      <div class="num-card reveal"><div class="num" data-target="7429">0</div><div class="num-label">сообщений</div></div>
+      <div class="num-card reveal"><div class="num" data-target="901">0</div><div class="num-label">кружочков</div></div>
+      <div class="num-card reveal"><div class="num" data-target="126">0</div><div class="num-label">голосовых</div></div>
+      <div class="num-card reveal"><div class="num" data-target="217">0</div><div class="num-label">фотографий</div></div>
+      <div class="num-card reveal"><div class="num" data-target="448">0</div><div class="num-label">стикеров</div></div>
+      <div class="num-card reveal"><div class="num" data-target="95">0</div><div class="num-label">раз «люблю»</div></div>
+      <div class="num-card reveal"><div class="num" data-target="486">0</div><div class="num-label">сердечек ❤️</div></div>
+    </div>
+    <p class="num-foot reveal">а ещё <b>10 звонков</b> на <b>почти 3 часа</b> — самый долгий длился <b>47 минут</b> в ночь на 24 мая 🌙</p>
+  </section>
+
+  <!-- WHO -->
+  <section class="section who">
+    <h2 class="sec-title reveal">Кто писал больше</h2>
+    <div class="who-wrap reveal">
+      <div class="who-row">
+        <div class="who-name">Лися 🤍</div>
+        <div class="who-bar"><span class="who-fill" data-w="55" style="--c1:#ff9ec4;--c2:#ff6fa5"></span></div>
+        <div class="who-val">4 090</div>
+      </div>
+      <div class="who-row">
+        <div class="who-name">morne 💙</div>
+        <div class="who-bar"><span class="who-fill" data-w="45" style="--c1:#8fb8ff;--c2:#5b8def"></span></div>
+        <div class="who-val">3 339</div>
+      </div>
+    </div>
+    <p class="sec-sub reveal">почти поровну — но ты, конечно, чуть болтливее 😏🤍</p>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="section timeline">
+    <h2 class="sec-title reveal">Как всё было</h2>
+    <div class="tl">
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><div class="tl-date">9 мая</div><h3>Первое «привет»</h3><p>«Привет, с дайвинчика?» — так всё и началось. Тогда мы ещё не знали, чем это обернётся.</p></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><div class="tl-date">11 мая · 01:14</div><h3>Первое «люблю тебя»</h3><p>Ты написала первая: «люблю тебя 🤍🤍🤍». Через пару часов, в 03:55 — «И я тебя люблю ❤️❤️».</p></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><div class="tl-date">12 мая</div><h3>Наши договорённости</h3><p>Большой честный разговор: решать всё сразу, без секретов, говорить друг другу всё. С этого началось «по-настоящему».</p></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><div class="tl-date">23 мая · 22:12</div><h3>Звёздочки</h3><p>Подарок из звёзд, сложенный в одну фразу: <b>Я · Тебя · Люблю · 💕</b></p></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><div class="tl-date">24 мая · ночь</div><h3>Тот самый звонок</h3><p>47 минут до трёх ночи. «ты же моя сладость… хочется тискать, любить и оберегать 🥺».</p></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><div class="tl-date">29 мая</div><h3>И это только начало</h3><p>«ну я тебя люблю капец». 20 дней позади — а впереди ещё целая история 🤍</p></div></div>
+    </div>
+  </section>
+
+  <!-- STARS -->
+  <section class="section stars">
+    <h2 class="sec-title reveal">Те самые звёздочки</h2>
+    <p class="sec-sub reveal">23 мая, 22:12 — слово за словом</p>
+    <div class="stars-row">
+      <div class="star-word reveal">Я</div>
+      <div class="star-word reveal">Тебя</div>
+      <div class="star-word reveal">Люблю</div>
+      <div class="star-word reveal">💕</div>
+    </div>
+  </section>
+
+  <!-- QUOTES -->
+  <section class="section quotes">
+    <h2 class="sec-title reveal">Из нашего чата</h2>
+    <div class="quote-stage reveal">
+      <div id="quote-text" class="quote-text"></div>
+      <div id="quote-meta" class="quote-meta"></div>
+      <div class="quote-dots" id="quote-dots"></div>
+    </div>
+  </section>
+
+  <!-- CHART -->
+  <section class="section chart-sec">
+    <h2 class="sec-title reveal">Сообщения по дням</h2>
+    <p class="sec-sub reveal">каждый столбик — один наш день</p>
+    <div class="chart reveal" id="chart"></div>
+  </section>
+
+  <!-- LETTER -->
+  <section class="section letter">
+    <div class="letter-card reveal">
+      <div class="letter-heart">🤍</div>
+      <h2>Лися,</h2>
+      <p>за 20 дней ты стала для меня самым тёплым «доброе утро» и самым родным «сладких снов». Спасибо, что ты есть — такая настоящая, смешная и моя.</p>
+      <p>Эта страница — про нас. Про 7 429 сообщений, про ночные звонки, про звёздочки и про то самое «люблю тебя».</p>
+      <p class="letter-sign">и это только начало 💕</p>
+      <button id="boom-btn">нажми меня 🤍</button>
+    </div>
+  </section>
+
+  <footer class="foot">сделано с любовью · 9–29 мая 2026</footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
